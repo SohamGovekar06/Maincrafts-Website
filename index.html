@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MainCrafts | Build Smarter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <span class="logo-mark"><i class="fa-solid fa-layer-group"></i></span>
+                Main<span>Crafts</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+
+                <li class="dropdown" id="dropdown">
+                    <button class="services-btn" id="servicesBtn">
+                        Services <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="#services"><i class="fa-solid fa-code"></i> Web Design</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-mobile-screen-button"></i> App Development</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Start a Project <i class="fa-solid fa-arrow-right"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-orb orb-one"></div>
+            <div class="hero-orb orb-two"></div>
+
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        <span></span>
+                        DIGITAL SOLUTIONS FOR MODERN IDEAS
+                    </div>
+
+                    <h1>Build digital experiences that <span>move ideas forward.</span></h1>
+
+                    <p>
+                        MainCrafts helps startups, creators and growing businesses turn ambitious ideas into fast, beautiful and scalable digital products.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="primary-btn">
+                            Start Your Project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#features" class="secondary-btn">
+                            <i class="fa-solid fa-play"></i> Explore Features
+                        </a>
+                    </div>
+
+                    <div class="trusted">
+                        <div class="avatars">
+                            <span>AS</span>
+                            <span>RK</span>
+                            <span>SM</span>
+                        </div>
+                        <p><strong>Trusted by creative teams</strong><br>Built for ideas that deserve attention.</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="dashboard-card">
+                        <div class="dashboard-top">
+                            <div>
+                                <p>Project growth</p>
+                                <h3>+128.4%</h3>
+                            </div>
+                            <span class="growth-icon"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                        </div>
+
+                        <div class="chart">
+                            <span style="height: 35%;"></span>
+                            <span style="height: 48%;"></span>
+                            <span style="height: 42%;"></span>
+                            <span style="height: 65%;"></span>
+                            <span style="height: 58%;"></span>
+                            <span style="height: 84%;"></span>
+                            <span style="height: 100%;"></span>
+                        </div>
+
+                        <div class="chart-labels">
+                            <span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-one">
+                        <span class="mini-icon purple"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                        <div>
+                            <strong>Design that converts</strong>
+                            <small>Built with purpose</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-two">
+                        <span class="mini-icon yellow"><i class="fa-solid fa-bolt"></i></span>
+                        <div>
+                            <strong>Fast & scalable</strong>
+                            <small>Ready to grow</small>
+                        </div>
+                    </div>
+
+                    <div class="visual-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div><strong>50+</strong><span>Projects designed</span></div>
+                <div><strong>99%</strong><span>Responsive layouts</span></div>
+                <div><strong>24/7</strong><span>Creative thinking</span></div>
+                <div><strong>100%</strong><span>Growth focused</span></div>
+            </div>
+        </section>
+
+        <section class="features-section section-padding" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow dark"><span></span> WHY CHOOSE MAINCRAFTS</div>
+                    <h2>Everything you need to build <span>with confidence.</span></h2>
+                    <p>Smart design, clean development and a user-first approach—made for your next big move.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon icon-purple"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Fast Performance</h3>
+                        <p>Optimized websites that load quickly and keep visitors engaged from the first click.</p>
+                        <a href="#services">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-blue"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Fully Responsive</h3>
+                        <p>Every screen gets a seamless experience—from desktop and tablet to mobile.</p>
+                        <a href="#services">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-orange"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Scalable Solutions</h3>
+                        <p>A strong digital foundation that can evolve as your business and audience grow.</p>
+                        <a href="#services">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-green"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Secure & Reliable</h3>
+                        <p>Thoughtful, stable experiences built using modern web practices and clean code.</p>
+                        <a href="#services">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section section-padding" id="services">
+            <div class="container services-layout">
+                <div class="services-copy">
+                    <div class="eyebrow dark"><span></span> WHAT WE CREATE</div>
+                    <h2>One team. <span>Endless digital possibilities.</span></h2>
+                    <p>From first idea to final launch, MainCrafts brings strategy, design and development together in one smooth process.</p>
+
+                    <a href="#contact" class="primary-btn">
+                        Discuss Your Idea <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="services-list">
+                    <article class="service-item">
+                        <div class="service-number">01</div>
+                        <div>
+                            <h3>Web Design & Development</h3>
+                            <p>Modern, responsive websites that make a strong first impression.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </article>
+
+                    <article class="service-item">
+                        <div class="service-number">02</div>
+                        <div>
+                            <h3>Mobile App Experiences</h3>
+                            <p>Clean app interfaces designed for real people and real devices.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </article>
+
+                    <article class="service-item">
+                        <div class="service-number">03</div>
+                        <div>
+                            <h3>UI/UX & Product Design</h3>
+                            <p>Clear user journeys that turn complex ideas into easy experiences.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" id="contact">
+            <div class="container cta-box">
+                <div>
+                    <div class="eyebrow"><span></span> READY WHEN YOU ARE</div>
+                    <h2>Have an idea worth building?</h2>
+                    <p>Let’s create a digital experience people will remember.</p>
+                </div>
+
+                <a href="mailto:hr@maincrafts.com" class="cta-white-btn">
+                    Contact Us <i class="fa-solid fa-paper-plane"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-mark"><i class="fa-solid fa-layer-group"></i></span>
+                Main<span>Crafts</span>
+            </a>
+
+            <p>Designing smarter digital experiences for ambitious ideas.</p>
+
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="mailto:hr@maincrafts.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2025 MainCrafts. All Rights Reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="mailto:hr@maincrafts.com">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
